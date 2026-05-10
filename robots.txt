@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liatsitbon-cpa.co.il/sitemap.xml
